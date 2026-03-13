@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+05_APPROVAL_QUEUE/
+02_SCRIPTS/
+social_pipeline.log
